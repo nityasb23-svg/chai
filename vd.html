@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Will You Be My Valentine Abinash?</title>
+
+  <style>
+    /* BASIC RESET */
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #0b0b0b; /* black background */
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+    /* MAIN BOX */
+    .box {
+      background: #111;
+      padding: 30px 40px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(255,255,255,0.05);
+      width: 320px;
+    }
+
+    h1 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #aaa;
+      margin-bottom: 25px;
+    }
+
+    /* BUTTONS */
+    button {
+      padding: 10px 22px;
+      margin: 8px;
+      border: none;
+      border-radius: 20px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    #yes {
+      background: white;
+      color: black;
+    }
+
+    #no {
+      background: #222;
+      color: white;
+      border: 1px solid #444;
+    }
+
+    /* MUSIC NOTE */
+    .note {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box" id="card">
+    <div class="note">🎧</div>
+    <h1>Will you be my Valentine Abinash?</h1>
+    <p>Chup chaap ha bolde</p>
+
+    <button id="yes">Yes</button>
+    <button id="no">No</button>
+  </div>
+
+  <script>
+    // GET ELEMENTS
+    const yesBtn = document.getElementById("yes");
+    const noBtn = document.getElementById("no");
+    const card = document.getElementById("card");
+
+    // YES CLICK
+    yesBtn.onclick = function () {
+      card.innerHTML = "<div class='note'>🎶</div><h1>Chal chal chal ❤️</h1><p>As you should because I am a diva.</p>";
+    };
+
+    // NO HOVER (moves slightly)
+    noBtn.onmouseover = function () {
+      const x = Math.random() * 80 - 40;
+      const y = Math.random() * 80 - 40;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    };
+  </script>
+
+</body>
+</html>
